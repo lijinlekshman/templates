@@ -1,0 +1,39 @@
+.carousel-3d-container {
+  width: 700px;
+  height: 400px;
+  margin: 60px auto;
+  perspective: 1200px;
+  user-select: none;
+  overflow: visible;
+}
+.carousel-3d {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: absolute;
+}
+.carousel-card {
+  position: absolute;
+  /* width: 260px;
+  height: 180px; */
+  /* left: 50%;
+  top: 50%; */
+  transform-style: preserve-3d;
+  margin-left: -130px;
+  /* margin-top: -90px; */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* transform: none !important; */
+}
+.carousel-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
